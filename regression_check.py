@@ -3,7 +3,7 @@ from scores import total_scores
 
 def check_paired_students():
     data = [[10, 20], [5, 5]]
-    expected = None  # Replace None with contract-derived expected totals.
+    expected = [30, 10]  # Replace None with contract-derived expected totals.
     actual = total_scores(data)
     assert actual == expected, f"actual={actual}, expected={expected}"
     # Once paired case is correct, also verify reversed order with fixed expectations.
